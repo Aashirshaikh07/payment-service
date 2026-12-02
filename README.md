@@ -26,6 +26,8 @@
 
 The Payment Service owns the payment lifecycle for e-commerce orders. It creates Razorpay checkout orders, verifies callbacks and webhooks, and publishes payment outcomes to the order service through Kafka. Payment state changes and their outgoing events are recorded together in MySQL using a transactional outbox.
 
+See how payment outcomes reach the order backend and trigger confirmation in the [E-commerce Architecture Hub](https://github.com/Aashirshaikh07/event-driven-ecommerce-architecture).
+
 > **Verified in Razorpay Test Mode.** With `POST /payments/verify` blocked in the browser, ngrok showed HTTP `200` for the capture webhook and the order reached `CONFIRMED`. [Reproduce the test](#verify-a-webhook-in-razorpay-test-mode)
 
 ## How It Works
